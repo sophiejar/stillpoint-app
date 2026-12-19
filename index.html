@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stillpoint: a steadier mouse for shaky hands</title>
+<meta name="description" content="A free Windows app that steadies your mouse cursor when your hands shake. Try it in your browser first.">
+<meta property="og:title" content="Stillpoint steadies your mouse when your hands shake">
+<meta property="og:description" content="A free Windows app, made by a student. Try it in your browser first.">
+<meta property="og:image" content="https://sophiejar.github.io/stillpoint-app/preview.png">
+<meta property="og:url" content="https://sophiejar.github.io/stillpoint-app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.svg">
+<link rel="preload" href="fira-black.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#test">Skip to the click test</a>
+
+<header class="sheet pink">
+  <div class="in">
+    <p class="name"><img src="logo.svg" alt="" width="52" height="52">Stillpoint</p>
+    <h1>Stillpoint steadies your mouse when your hands shake.</h1>
+    <p class="lead">It's a free app for Windows. This is an early version, and I'm looking for people with tremors to try it and tell me what's wrong with it.</p>
+    <p class="go"><a class="button solid" href="#test">Try it in your browser</a><a class="button" href="#download">Download for Windows</a></p>
+    <p class="caption">The line down this page is a made-up tremor, run through the same steadying the app uses. The further you scroll, the more of it is switched on.</p>
+  </div>
+</header>
+
+<main>
+<section class="sheet white" id="parts">
+  <div class="in">
+    <h2>Turn on only the parts you need</h2>
+    <dl>
+      <div><dt>Your cursor shakes all the time</dt><dd>Stillpoint takes the shaking out of your movement. Click “Learn my hand” and it adjusts to yours.</dd></div>
+      <div><dt>It won't stay still</dt><dd>When you stop, the cursor freezes. It lets go as soon as you really move.</dd></div>
+      <div><dt>It jumps right as you click</dt><dd>The click can land where you were a moment before the jump.</dd></div>
+      <div><dt>You keep sliding past the button</dt><dd>It can work out which button you're heading for and hold you there. Move away and it lets go.</dd></div>
+      <div><dt>It clicks twice, or when you didn't mean to</dt><dd>You choose how quickly a second click counts, and how short a tap to ignore.</dd></div>
+      <div><dt>Your hand suddenly jerks</dt><dd>The cursor can wait where it was until your hand is calm again.</dd></div>
+      <div><dt>You want your normal mouse back</dt><dd>Press <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>P</kbd>, or pick a shortcut you like better.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sheet pale" id="test">
+  <div class="in">
+    <h2>See if it helps before you download anything</h2>
+    <p>Click 24 dots. Stillpoint is on for half of them and off for the other half, in a mixed-up order, so practice doesn't tip the result. It takes about a minute, and nothing is saved or sent.</p>
+    <label class="check"><input type="checkbox" id="fake"><span>My hands are steady. Add a pretend shake.</span></label>
+  </div>
+  <div class="wide">
+    <div id="arena">
+      <div id="target"></div>
+      <svg id="cursor" viewBox="0 0 26 36" aria-hidden="true"><path d="M2 2v26l7-6 5 12 5-2-5-12h9z" fill="#17265c" stroke="#fff" stroke-width="2"/></svg>
+      <div id="panel"><div id="result" aria-live="polite"><p>You'll need a mouse or trackpad for this.</p></div><button class="button solid" id="start">Start the test</button></div>
+    </div>
+    <p id="count"></p>
+  </div>
+</section>
+
+<section class="sheet white" id="app">
+  <div class="in pair">
+    <div>
+      <h2>What you'll see</h2>
+      <p>The rings on the left are your hand, live. The white dot in the middle is your cursor. Everything between them is movement Stillpoint took out. This picture uses a pretend shake.</p>
+      <p>It stays off until you turn it on, and you can change or switch off every part of it.</p>
+    </div>
+    <img src="app.png" width="1960" height="1320" alt="The Stillpoint window. On the left, rings show the shake being removed above a Turn off button and a choice of steadiness. On the right are switches for freezing, landing on buttons and the other features.">
+  </div>
+</section>
+
+<section class="sheet white" id="know">
+  <div class="in">
+    <h2>Before you try it</h2>
+    <ul>
+      <li><b>It's new.</b> It passes my tests on Windows, but very few people with tremors have used it so far. Windows 10 is the part I'm least sure of.</li>
+      <li><b>It's on the Microsoft Store.</b> Microsoft checked it before listing it, and you can uninstall it like any other app.</li>
+      <li><b>It takes getting used to.</b> You already correct for your shake, and now something else does too. Give it a day or two. If it feels slow or fights you, choose Light.</li>
+      <li><b>It isn't for everyone.</b> Someone with a light tremor tested an early version and was just as quick without it.</li>
+      <li><b>Keep it off in online games.</b> It changes how your mouse moves, and a game could mistake that for cheating.</li>
+      <li><b>Nothing leaves your computer.</b> The steadying is a small neural network that runs on your own machine. There's no account.</li>
+      <li><b>It isn't a medical treatment.</b> It changes what your cursor does, not what your hand does.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sheet navy" id="download">
+  <div class="in">
+    <h2>Download Stillpoint</h2>
+    <p><a class="button solid big" href="https://apps.microsoft.com/detail/9nhfrvq3lbxb">Get it from the Microsoft Store</a></p>
+    <ol>
+      <li>Open the Store page and install Stillpoint.</li>
+      <li>Open <b>Stillpoint</b> from your Start menu.</li>
+      <li>Click <b>Turn on</b>, then <b>Learn my hand</b>.</li>
+    </ol>
+    <h3>Can't use the Store?</h3>
+    <p>You can download the same app directly. Your browser or Windows may warn you that it's dangerous or could be malware. That's because this copy is new and isn't signed, and the Store one doesn't have that problem. Only go on if you're comfortable with that.</p>
+    <p class="direct"><a class="button" href="https://github.com/sophiejar/stillpoint-app/releases/download/v0.8/Stillpoint-Windows.zip">Download directly for Windows</a></p>
+    <p>Right-click the file, choose <b>Extract All</b>, then open <b>Stillpoint.exe</b>.</p>
+    <p>There's no Mac version yet.</p>
+    <h3>Then tell me how it went</h3>
+    <p>What annoyed you helps me more than what you liked. Message <b>draseca</b> on Discord, or <a href="https://github.com/sophiejar/stillpoint-app/issues/new">write to me on GitHub</a>.</p>
+    <p>If you run a support group or an organization, you're welcome to share this page.</p>
+    <footer>Made by Sophie Jarbath, a student.</footer>
+  </div>
+  <div id="still" aria-hidden="true"></div>
+</section>
+</main>
+
+<div id="rider" aria-hidden="true"></div>
+<script src="weights.js"></script>
+<script src="engine.js"></script>
+<script src="line.js"></script>
+<script src="test.js"></script>
+</body>
+</html>
